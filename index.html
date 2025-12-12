@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JST ISO 変換ツール</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>JST ISO 変換ツール</h1>
+
+      <section class="card">
+        <label for="dt">入力日時（日本時間）</label>
+        <input id="dt" type="datetime-local" step="1" placeholder="YYYY-MM-DDTHH:MM[:SS]" />
+
+        <div class="actions">
+          <button id="convertBtn">UTC ISO (Z) に変換</button>
+          <button id="nowBtn" class="secondary">今現在の時刻で変換</button>
+        </div>
+
+        <div class="result">
+          <label for="output">出力（例: 2025-12-13T08:00:00.000Z）</label>
+          <input id="output" type="text" readonly placeholder="結果がここに表示されます" />
+          <button id="copyBtn" class="secondary">コピー</button>
+        </div>
+      </section>
+
+      <footer>
+        <small>入力は日本時間として扱い、UTCのZ付きISOへ変換します。</small>
+      </footer>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+  </html>
